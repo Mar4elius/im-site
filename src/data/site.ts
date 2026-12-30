@@ -102,7 +102,7 @@ export const about = {
 export const experience = {
   heading: "Making complex things feel simple.",
   intro:
-    "I have over 9 years of experience building web and mobile applications and working with databases. This is my current role — full work history is in my résumé.",
+    "I have over 9 years of experience building web applications and working with databases. I focus mainly on the back end, building core parts of the system, and also contribute to the front end. This is my current role — full work history is in my résumé.",
   current: {
     role: "Senior Software Engineer",
     company: "Jobber",
