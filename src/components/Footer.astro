@@ -1,15 +1,13 @@
 ---
 import Icon from "./Icon.astro";
 import { profile } from "../data/site";
-
-const year = new Date().getFullYear();
 ---
 
 <footer class="border-t border-line">
   <div
     class="shell flex flex-col gap-3 py-7 text-sm text-muted sm:flex-row sm:items-center sm:justify-between"
   >
-    <p>© {year} {profile.name}</p>
+    <p>© 2027 {profile.name}</p>
     <a
       href="/#top"
       class="inline-flex w-fit items-center gap-1.5 font-medium text-ink transition-colors hover:text-accent"
