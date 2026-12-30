@@ -114,15 +114,15 @@ export const experience = {
       "Build and ship customer-facing features across the stack, balancing usability, performance, and maintainability.",
       "Contribute to technical design and architecture discussions, helping the team choose practical, long-lived solutions.",
       "Raise the bar through thoughtful code reviews, pairing, and sharing context with teammates.",
-      "Use AI models like Claude, OpenAI, Grok, and Gemini in daily development work.",
-      "Partner with Product and Design to shape the product roadmap and deliver features that solve customer needs.",
-      "Research and share best practices with the team.",
-      "Mentor teammates at all levels and support their growth.",
-      "Explain complex technical ideas clearly to technical and non-technical people.",
+      "Use AI models like Claude, OpenAI, Grok, and Gemini to speed up daily development and improve code quality.",
+      "Partner with Product and Design to shape the product roadmap, delivering high-impact features that solve real customer needs.",
+      "Research and share best practices, helping the team stay current and work more effectively.",
+      "Mentor teammates at all levels, giving thoughtful feedback and supporting their growth.",
+      "Explain complex technical ideas clearly, adapting communication for both technical and non-technical audiences.",
     ],
   },
   earlierNote:
-    "Earlier engineering experience from 2018–2022 is summarized in my résumé.",
+    "Earlier engineering experience from 2018–2021 is summarized in my résumé.",
 };
 
 export const contact = {
