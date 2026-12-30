@@ -29,22 +29,20 @@ All page copy and links live in **`src/data/site.ts`**:
 - `socials` — LinkedIn and GitHub links
 - `glanceItems` — the three-column strip under the hero
 - `about` — heading, paragraphs, skill groups
-- `experience` — heading, current role, summary, highlights, earlier-experience note
+- `experience` — heading, current role, earlier roles, education
 - `contact` — closing paragraph
 
-### Placeholder content to replace before launch
+### Content to review before launch
 
-The current build uses realistic placeholder copy so the layout can be reviewed. Look for `PLACEHOLDER` comments in `src/data/site.ts`.
+The site now uses your real portrait, résumé, work history, education, skills, and email. These remaining items still use placeholder or draft copy:
 
-- [ ] Review/confirm email, LinkedIn, GitHub, location
-- [ ] Replace `availability`, `intro`, `seoDescription` if needed
-- [ ] Replace `glanceItems` focus area
-- [ ] Replace About heading and paragraphs with real copy
-- [ ] Replace skills with the real list
-- [ ] Replace Jobber role dates, summary, highlights, and earlier-experience note
-- [ ] Replace Contact body; remove "open to new opportunities" language if you prefer to stay discreet
-- [ ] Replace `public/og-image.png` (1200×630) if final copy, portrait, availability, or email changes
-- [ ] Update/remove the placeholder redirects in `netlify.toml` if old URLs are no longer needed
+- [ ] Review/confirm LinkedIn, GitHub, location
+- [ ] Review `availability`, `intro`, `seoDescription`
+- [ ] Review `glanceItems` focus area
+- [ ] Review About heading and paragraphs
+- [ ] Review Contact body; remove "open to new opportunities" language if you prefer to stay discreet
+- [ ] Review `public/og-image.png` (1200×630) if copy, availability, or contact details change
+- [ ] Review/remove the legacy redirects in `netlify.toml` if old URLs are no longer needed
 
 ### Other assets
 

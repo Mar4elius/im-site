@@ -4,13 +4,13 @@
  * PLACEHOLDER CONTENT NOTICE
  * This file currently contains placeholder copy for the layout preview.
  *
- * Real / provided by site owner:
+ * Real / provided by site owner or resume:
  *   - name, role, company, location, email, GitHub and LinkedIn links,
- *     portrait, résumé
+ *     portrait, résumé, work history, education, skills
  *
- * Placeholder (replace before launch):
- *   - availability, intro, SEO description, focus area, about copy, skills,
- *     role dates, experience summary and highlights, contact copy
+ * Still placeholder (review before launch):
+ *   - availability, intro, SEO description, focus area, about copy,
+ *     contact copy
  * ---------------------------------------------------------------------------
  */
 
@@ -23,7 +23,7 @@ export const profile = {
   locality: "Edmonton",
   region: "AB",
   country: "CA",
-  email: "marauman@gmail.com",
+  email: "imarchenko1@protonmail.com",
   /** Set to an empty string to hide the availability badge. */
   availability: "Open to new opportunities",
   intro:
@@ -68,51 +68,143 @@ export const about = {
   skillGroups: [
     {
       label: "Languages",
-      items: ["TypeScript", "JavaScript", "SQL", "Ruby", "PHP"],
+      items: ["JavaScript", "TypeScript", "PHP", "Ruby", "SQL"],
     },
     {
       label: "Frameworks & tools",
       items: [
-        "React",
-        "Node.js",
+        "Laravel",
         "Ruby on Rails",
-        "PostgreSQL",
+        "React",
+        "React Native",
+        "Vue.js",
+        "Tailwind CSS",
         "GraphQL",
-        "Anthropic Claude",
-        "OpenAI GPT",
+        "PostgreSQL",
+        "MySQL",
+        "AWS",
+        "GitHub",
       ],
     },
     {
-      label: "Strengths",
+      label: "AI tools",
       items: [
-        "System design",
-        "Technical leadership",
-        "Mentoring",
-        "Cross-functional delivery",
+        "Anthropic Claude",
+        "OpenAI GPT",
+        "OpenAI Codex",
+        "Grok",
+        "Gemini",
       ],
     },
   ],
 };
 
+export type ExperienceRole = {
+  role: string;
+  company: string;
+  location: string;
+  period: string;
+  initials: string;
+  summary?: string;
+  highlights: string[];
+  technologies: string[];
+};
+
 export const experience = {
   heading: "Making complex things feel simple.",
   intro:
-    "A snapshot of where I work and what I focus on. Full work history is in my résumé.",
+    "I have over 9 years of experience building web and mobile applications and working with databases. Here is a short overview of my roles — full details are in my résumé.",
   current: {
     role: "Senior Software Engineer",
     company: "Jobber",
     location: "Edmonton, AB",
-    period: "2022 — Present",
+    period: "Aug 2021 — Present",
+    initials: "J",
     summary:
-      "Building reliable product experiences with a team that helps small businesses succeed.",
+      "I build reliable product experiences with a team that helps small businesses succeed.",
     highlights: [
       "Build and ship customer-facing features across the stack, balancing usability, performance, and maintainability.",
       "Contribute to technical design and architecture discussions, helping the team choose practical, long-lived solutions.",
       "Raise the bar through thoughtful code reviews, pairing, and sharing context with teammates.",
+      "Use AI models like Claude, OpenAI, Grok, and Gemini in daily development work.",
+      "Partner with Product and Design to shape the product roadmap and deliver features that solve customer needs.",
+      "Research and share best practices with the team.",
+      "Mentor teammates at all levels and support their growth.",
+      "Explain complex technical ideas clearly to technical and non-technical people.",
     ],
+    technologies: [
+      "Ruby on Rails",
+      "React",
+      "GraphQL",
+      "PostgreSQL",
+      "GitHub",
+      "Claude",
+      "Codex",
+    ],
+  } satisfies ExperienceRole,
+  earlier: [
+    {
+      role: "Full Stack Developer",
+      company: "Paper Leaf",
+      location: "Edmonton, AB",
+      period: "Feb 2021 — Mar 2021",
+      initials: "PL",
+      highlights: [
+        "Built small modules for existing systems to add new features for clients.",
+        "Maintained and updated website plugins.",
+        "Joined client meetings and helped with project planning.",
+        "Tested websites, documented bugs, and reported them to the project manager.",
+      ],
+      technologies: ["PHP", "Laravel", "MySQL", "Sass", "Bootstrap", "GitHub"],
+    },
+    {
+      role: "Full Stack Developer",
+      company: "PDERAS Consulting Group",
+      location: "Edmonton, AB",
+      period: "Oct 2018 — Feb 2021",
+      initials: "PCG",
+      highlights: [
+        "Built front-end and back-end code to meet customer requirements.",
+        "Designed, tested, and supported four live web applications.",
+        "Added new modules and components to existing systems.",
+        "Researched tools and technologies to find the best solution for each task.",
+        "Wrote and updated project documentation.",
+        "Helped teammates on several projects.",
+      ],
+      technologies: [
+        "PHP",
+        "Laravel",
+        "MySQL",
+        "JavaScript",
+        "Vue.js",
+        "Tailwind CSS",
+        "Sass",
+        "GitHub",
+      ],
+    },
+    {
+      role: "Systems Support (Co-op)",
+      company: "Imperial Oil Strathcona Refinery",
+      location: "Edmonton, AB",
+      period: "May 2017 — Aug 2017",
+      initials: "IO",
+      highlights: [
+        "Wrote SQL queries to add, read, update, and delete data in Access databases.",
+        "Designed database models and rules using ER diagrams.",
+        "Built forms to create, view, update, and delete records.",
+        "Built reports based on client requirements.",
+        "Met with clients to gather requirements for new databases.",
+        "Wrote documentation, tested code, and fixed bugs.",
+      ],
+      technologies: ["VB.NET", "Microsoft Access"],
+    },
+  ] satisfies ExperienceRole[],
+  education: {
+    school: "Northern Alberta Institute of Technology (NAIT)",
+    location: "Edmonton, AB",
+    program: "Digital Media and IT (DMIT) — Computer Software Development",
+    period: "Sep 2015 — Apr 2018",
   },
-  earlierNote:
-    "Earlier engineering experience from 2018–2022 is summarized in my résumé.",
 };
 
 export const contact = {
