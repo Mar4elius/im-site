@@ -74,7 +74,15 @@ export const about = {
     },
     {
       label: "Frameworks & tools",
-      items: ["React", "Node.js", "Ruby on Rails", "PostgreSQL", "GraphQL"],
+      items: [
+        "React",
+        "Node.js",
+        "Ruby on Rails",
+        "PostgreSQL",
+        "GraphQL",
+        "Anthropic Claude",
+        "OpenAI GPT",
+      ],
     },
     {
       label: "Strengths",
