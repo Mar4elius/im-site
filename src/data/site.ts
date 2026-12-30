@@ -4,7 +4,7 @@
  * PLACEHOLDER CONTENT NOTICE
  * This file currently contains placeholder copy for the layout preview.
  *
- * Real / carried over from the old site (verify before launch):
+ * Real / provided by site owner:
  *   - name, role, company, location, email, GitHub and LinkedIn links, portrait
  *
  * Placeholder (replace before launch):

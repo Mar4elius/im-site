@@ -43,14 +43,13 @@ The current build uses realistic placeholder copy so the layout can be reviewed.
 - [ ] Replace skills with the real list
 - [ ] Replace Jobber role dates, summary, highlights, and earlier-experience note
 - [ ] Replace Contact body; remove "open to new opportunities" language if you prefer to stay discreet
-- [ ] Replace `src/assets/portrait.jpg` with a high-resolution square headshot (800×800 or larger recommended)
 - [ ] Replace `public/resume.pdf` (currently a placeholder PDF)
 - [ ] Replace `public/og-image.png` (1200×630) if final copy, portrait, availability, or email changes
 - [ ] Update/remove the placeholder redirects in `netlify.toml` if old URLs are no longer needed
 
 ### Other assets
 
-- `src/assets/portrait.jpg` — hero portrait. After replacing it, update the `widths`/`sizes` values in `src/components/Hero.astro` to generate additional image sizes.
+- `src/assets/portrait.jpg` — hero portrait (582×582 square crop, metadata stripped). Astro generates 200/400/582px WebP sizes based on `widths` in `src/components/Hero.astro`.
 - `public/resume.pdf` — résumé download. Any PDF placed here is linked from the header, hero, and Experience section.
 - `public/og-image.png` — social sharing image (1200×630).
 - `public/favicon.svg`, `public/favicon.ico`, `public/apple-touch-icon.png` — "IM" monogram icons.
