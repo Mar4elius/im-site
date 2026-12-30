@@ -109,7 +109,7 @@ export const experience = {
     location: "Edmonton, AB",
     period: "Aug 2021 — Present",
     summary:
-      "I build reliable product experiences with a team that helps small businesses succeed.",
+      "I'm part of the team that owns the communications system, contributing across the front end and back end to help organizations send their SMS and email communications reliably.",
     highlights: [
       "Build and ship customer-facing features across the stack, balancing usability, performance, and maintainability.",
       "Contribute to technical design and architecture discussions, helping the team choose practical, long-lived solutions.",
