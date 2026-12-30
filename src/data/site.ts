@@ -109,14 +109,13 @@ export const experience = {
     location: "Edmonton, AB",
     period: "Aug 2021 — Present",
     summary:
-      "I'm part of the team that owns the communications system, contributing across the front end and back end to help organizations send their SMS and email communications reliably.",
+      "I'm part of the team that owns the communications system, contributing across the front end and back end to help our customers send their SMS and email communications reliably.",
     highlights: [
       "Build and ship customer-facing features across the stack, balancing usability, performance, and maintainability.",
       "Contribute to technical design and architecture discussions, helping the team choose practical, long-lived solutions.",
       "Raise the bar through thoughtful code reviews, pairing, and sharing context with teammates.",
       "Use AI models like Claude, OpenAI, Grok, and Gemini to speed up daily development and improve code quality.",
       "Partner with Product and Design to shape the product roadmap, delivering high-impact features that solve real customer needs.",
-      "Research and share best practices, helping the team stay current and work more effectively.",
       "Mentor teammates at all levels, giving thoughtful feedback and supporting their growth.",
       "Explain complex technical ideas clearly, adapting communication for both technical and non-technical audiences.",
     ],
