@@ -24,8 +24,8 @@ export const profile = {
   region: "AB",
   country: "CA",
   email: "imarchenko1@protonmail.com",
-  /** Set to an empty string to hide the availability badge. */
-  availability: "Open to new opportunities",
+  /** Leave empty to hide the availability badge. */
+  availability: "",
   intro:
     "I'm a Senior Software Engineer at Jobber, building thoughtful, reliable software for the web. I care about clear thinking, good craft, and products that make everyday work easier.",
   seoDescription:
