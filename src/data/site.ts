@@ -5,14 +5,12 @@
  * This file currently contains placeholder copy for the layout preview.
  *
  * Real / provided by site owner:
- *   - name, role, company, location, email, GitHub and LinkedIn links, portrait
+ *   - name, role, company, location, email, GitHub and LinkedIn links,
+ *     portrait, résumé
  *
  * Placeholder (replace before launch):
  *   - availability, intro, SEO description, focus area, about copy, skills,
  *     role dates, experience summary and highlights, contact copy
- *
- * Other placeholder assets:
- *   - public/resume.pdf
  * ---------------------------------------------------------------------------
  */
 

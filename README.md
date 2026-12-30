@@ -43,7 +43,6 @@ The current build uses realistic placeholder copy so the layout can be reviewed.
 - [ ] Replace skills with the real list
 - [ ] Replace Jobber role dates, summary, highlights, and earlier-experience note
 - [ ] Replace Contact body; remove "open to new opportunities" language if you prefer to stay discreet
-- [ ] Replace `public/resume.pdf` (currently a placeholder PDF)
 - [ ] Replace `public/og-image.png` (1200×630) if final copy, portrait, availability, or email changes
 - [ ] Update/remove the placeholder redirects in `netlify.toml` if old URLs are no longer needed
 
