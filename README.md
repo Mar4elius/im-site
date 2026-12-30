@@ -29,12 +29,12 @@ All page copy and links live in **`src/data/site.ts`**:
 - `socials` — LinkedIn and GitHub links
 - `glanceItems` — the three-column strip under the hero
 - `about` — heading, paragraphs, skill groups
-- `experience` — heading, current role, earlier roles, education
+- `experience` — heading, current role, summary, highlights, earlier-experience note
 - `contact` — closing paragraph
 
 ### Content to review before launch
 
-The site now uses your real portrait, résumé, work history, education, skills, and email. These remaining items still use placeholder or draft copy:
+The site now uses your real portrait, résumé, current role, skills, and email. These remaining items still use placeholder or draft copy:
 
 - [ ] Review/confirm LinkedIn, GitHub, location
 - [ ] Review `availability`, `intro`, `seoDescription`
