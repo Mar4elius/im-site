@@ -1,99 +1,87 @@
-<!-- AUTO-GENERATED-CONTENT:START (STARTER) -->
-<p align="center">
-  <a href="https://www.gatsbyjs.org">
-    <img alt="Gatsby" src="https://www.gatsbyjs.org/monogram.svg" width="60" />
-  </a>
-</p>
-<h1 align="center">
-  Gatsby's hello-world starter
-</h1>
+# imarchenko.com
 
-Kick off your project with this hello-world boilerplate. This starter ships with the main Gatsby configuration files you might need to get up and running blazing fast with the blazing fast app generator for React.
+Personal site for Igor Marchenko — a single-page, recruiter-friendly homepage built with [Astro](https://astro.build) and Tailwind CSS.
 
-_Have another more specific idea? You may want to check out our vibrant collection of [official and community-created starters](https://www.gatsbyjs.org/docs/gatsby-starters/)._
+## Stack
 
-## 🚀 Quick start
+- Astro 7 (static output, no runtime JavaScript)
+- Tailwind CSS 4
+- Self-hosted variable fonts: Newsreader (display) + Inter (body)
+- Netlify for hosting
 
-1.  **Create a Gatsby site.**
+## Local development
 
-    Use the Gatsby CLI to create a new site, specifying the hello-world starter.
+Requires Node.js `>=22.23.4` (Node 24 recommended; see `.nvmrc`).
 
-    ```shell
-    # create a new Gatsby site using the hello-world starter
-    gatsby new my-hello-world-starter https://github.com/gatsbyjs/gatsby-starter-hello-world
-    ```
+```bash
+npm install
+npm run dev      # start local dev server
+npm run build    # production build to dist/
+npm run preview  # preview the production build
+npm run check    # Astro + TypeScript diagnostics
+```
 
-1.  **Start developing.**
+## Editing content
 
-    Navigate into your new site’s directory and start it up.
+All page copy and links live in **`src/data/site.ts`**:
 
-    ```shell
-    cd my-hello-world-starter/
-    gatsby develop
-    ```
+- `profile` — name, role, company, location, email, availability, hero intro, résumé URL
+- `socials` — LinkedIn and GitHub links
+- `glanceItems` — the three-column strip under the hero
+- `about` — heading, paragraphs, skill groups
+- `experience` — heading, current role, summary, highlights, earlier-experience note
+- `contact` — closing paragraph
 
-1.  **Open the source code and start editing!**
+### Placeholder content to replace before launch
 
-    Your site is now running at `http://localhost:8000`!
+The current build uses realistic placeholder copy so the layout can be reviewed. Look for `PLACEHOLDER` comments in `src/data/site.ts`.
 
-    _Note: You'll also see a second link: _`http://localhost:8000/___graphql`_. This is a tool you can use to experiment with querying your data. Learn more about using this tool in the [Gatsby tutorial](https://www.gatsbyjs.org/tutorial/part-five/#introducing-graphiql)._
+- [ ] Review/confirm email, LinkedIn, GitHub, location
+- [ ] Replace `availability`, `intro`, `seoDescription` if needed
+- [ ] Replace `glanceItems` focus area
+- [ ] Replace About heading and paragraphs with real copy
+- [ ] Replace skills with the real list
+- [ ] Replace Jobber role dates, summary, highlights, and earlier-experience note
+- [ ] Replace Contact body; remove "open to new opportunities" language if you prefer to stay discreet
+- [ ] Replace `src/assets/portrait.jpg` with a high-resolution square headshot (800×800 or larger recommended)
+- [ ] Replace `public/resume.pdf` (currently a placeholder PDF)
+- [ ] Replace `public/og-image.png` (1200×630) if final copy, portrait, availability, or email changes
+- [ ] Update/remove the placeholder redirects in `netlify.toml` if old URLs are no longer needed
 
-    Open the `my-hello-world-starter` directory in your code editor of choice and edit `src/pages/index.js`. Save your changes and the browser will update in real time!
+### Other assets
 
-## 🧐 What's inside?
+- `src/assets/portrait.jpg` — hero portrait. After replacing it, update the `widths`/`sizes` values in `src/components/Hero.astro` to generate additional image sizes.
+- `public/resume.pdf` — résumé download. Any PDF placed here is linked from the header, hero, and Experience section.
+- `public/og-image.png` — social sharing image (1200×630).
+- `public/favicon.svg`, `public/favicon.ico`, `public/apple-touch-icon.png` — "IM" monogram icons.
 
-A quick look at the top-level files and directories you'll see in a Gatsby project.
+## Project structure
 
-    .
-    ├── node_modules
-    ├── src
-    ├── .gitignore
-    ├── .prettierrc
-    ├── gatsby-browser.js
-    ├── gatsby-config.js
-    ├── gatsby-node.js
-    ├── gatsby-ssr.js
-    ├── LICENSE
-    ├── package-lock.json
-    ├── package.json
-    └── README.md
+```text
+public/                 static assets, robots.txt, résumé, OG image, icons
+src/
+  assets/portrait.jpg   hero portrait (optimized by Astro)
+  components/           Header, Hero, About, Experience, Contact, Footer, Icon
+  data/site.ts          all editable site content
+  layouts/BaseLayout.astro  HTML head, SEO/Open Graph, JSON-LD, shared layout
+  pages/index.astro     single-page homepage
+  pages/404.astro       not-found page
+  styles/global.css     Tailwind import, design tokens, shared component styles
+netlify.toml            Netlify build, headers, legacy-URL redirects
+astro.config.mjs        site URL, sitemap, Tailwind integration
+```
 
-1.  **`/node_modules`**: This directory contains all of the modules of code that your project depends on (npm packages) are automatically installed.
+## Deployment
 
-2.  **`/src`**: This directory will contain all of the code related to what you will see on the front-end of your site (what you see in the browser) such as your site header or a page template. `src` is a convention for “source code”.
+Hosted on **Netlify** with configuration in `netlify.toml`:
 
-3.  **`.gitignore`**: This file tells git which files it should not track / not maintain a version history for.
+- Build command: `npm run build`
+- Publish directory: `dist`
+- Node: `24`
 
-4.  **`.prettierrc`**: This is a configuration file for [Prettier](https://prettier.io/). Prettier is a tool to help keep the formatting of your code consistent.
+Legacy Gatsby URLs redirect to the new sections:
 
-5.  **`gatsby-browser.js`**: This file is where Gatsby expects to find any usage of the [Gatsby browser APIs](https://www.gatsbyjs.org/docs/browser-apis/) (if any). These allow customization/extension of default Gatsby settings affecting the browser.
+- `/my-code/` → `/#experience`
+- `/about-me/` → `/#about`
 
-6.  **`gatsby-config.js`**: This is the main configuration file for a Gatsby site. This is where you can specify information about your site (metadata) like the site title and description, which Gatsby plugins you’d like to include, etc. (Check out the [config docs](https://www.gatsbyjs.org/docs/gatsby-config/) for more detail).
-
-7.  **`gatsby-node.js`**: This file is where Gatsby expects to find any usage of the [Gatsby Node APIs](https://www.gatsbyjs.org/docs/node-apis/) (if any). These allow customization/extension of default Gatsby settings affecting pieces of the site build process.
-
-8.  **`gatsby-ssr.js`**: This file is where Gatsby expects to find any usage of the [Gatsby server-side rendering APIs](https://www.gatsbyjs.org/docs/ssr-apis/) (if any). These allow customization of default Gatsby settings affecting server-side rendering.
-
-9.  **`LICENSE`**: Gatsby is licensed under the MIT license.
-
-10. **`package-lock.json`** (See `package.json` below, first). This is an automatically generated file based on the exact versions of your npm dependencies that were installed for your project. **(You won’t change this file directly).**
-
-11. **`package.json`**: A manifest file for Node.js projects, which includes things like metadata (the project’s name, author, etc). This manifest is how npm knows which packages to install for your project.
-
-12. **`README.md`**: A text file containing useful reference information about your project.
-
-## 🎓 Learning Gatsby
-
-Looking for more guidance? Full documentation for Gatsby lives [on the website](https://www.gatsbyjs.org/). Here are some places to start:
-
-- **For most developers, we recommend starting with our [in-depth tutorial for creating a site with Gatsby](https://www.gatsbyjs.org/tutorial/).** It starts with zero assumptions about your level of ability and walks through every step of the process.
-
-- **To dive straight into code samples, head [to our documentation](https://www.gatsbyjs.org/docs/).** In particular, check out the _Guides_, _API Reference_, and _Advanced Tutorials_ sections in the sidebar.
-
-## 💫 Deploy
-
-[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/gatsbyjs/gatsby-starter-hello-world)
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/import/project?template=https://github.com/gatsbyjs/gatsby-starter-hello-world)
-
-<!-- AUTO-GENERATED-CONTENT:END -->
+If the Netlify dashboard has different build settings, align them with `netlify.toml`. The static `dist/` output can also be deployed to Cloudflare Workers/Pages or any static host if hosting changes later.

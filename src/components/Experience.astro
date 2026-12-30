@@ -1,0 +1,91 @@
+---
+import Icon from "./Icon.astro";
+import { experience, profile } from "../data/site";
+---
+
+<section
+  id="experience"
+  aria-labelledby="experience-title"
+  class="border-t border-line bg-sand/45"
+>
+  <div class="shell py-20 sm:py-24 lg:py-28">
+    <div class="grid gap-9 lg:grid-cols-12 lg:gap-12">
+      <div class="lg:col-span-4">
+        <p class="eyebrow text-accent-strong">02 — Experience</p>
+        <h2
+          id="experience-title"
+          class="mt-4 max-w-sm font-display text-4xl font-medium leading-[1.05] tracking-[-0.02em] text-ink sm:text-[2.75rem]"
+        >
+          {experience.heading}
+        </h2>
+        <p class="mt-5 max-w-sm text-[0.98rem] leading-7 text-muted">
+          {experience.intro}
+        </p>
+        <a href={profile.resumeUrl} download class="link-arrow mt-6">
+          Download résumé
+          <Icon name="download" class="h-3.5 w-3.5 text-accent" />
+        </a>
+      </div>
+
+      <div class="lg:col-span-8">
+        <article
+          class="rounded-2xl border border-line bg-surface p-6 shadow-card sm:p-8 lg:p-9"
+        >
+          <div
+            class="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between sm:gap-6"
+          >
+            <div class="flex items-start gap-4">
+              <div
+                class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-navy font-display text-[1.6rem] font-medium leading-none text-paper"
+                aria-hidden="true"
+              >
+                J
+              </div>
+              <div>
+                <h3
+                  class="font-display text-[1.65rem] font-medium leading-tight tracking-[-0.015em] text-ink"
+                >
+                  {experience.current.role}
+                </h3>
+                <p class="mt-1.5 text-sm text-muted">
+                  <span class="font-medium text-ink">
+                    {experience.current.company}
+                  </span>
+                  <span class="mx-1.5 text-line" aria-hidden="true">·</span>
+                  {experience.current.location}
+                </p>
+              </div>
+            </div>
+            <p
+              class="w-fit shrink-0 rounded-full border border-line bg-paper/70 px-3.5 py-1.5 text-xs font-medium leading-none text-muted"
+            >
+              {experience.current.period}
+            </p>
+          </div>
+
+          <p class="mt-6 text-[1rem] leading-7 text-muted">
+            {experience.current.summary}
+          </p>
+
+          <ul class="mt-6 space-y-3.5 border-t border-line pt-6">
+            {
+              experience.current.highlights.map((highlight) => (
+                <li class="flex gap-3 text-[0.95rem] leading-7 text-muted">
+                  <span
+                    class="mt-[0.68rem] h-1.5 w-1.5 shrink-0 rounded-full bg-accent"
+                    aria-hidden="true"
+                  />
+                  <span>{highlight}</span>
+                </li>
+              ))
+            }
+          </ul>
+        </article>
+
+        <p class="mt-5 px-1 text-sm leading-6 text-muted">
+          {experience.earlierNote}
+        </p>
+      </div>
+    </div>
+  </div>
+</section>

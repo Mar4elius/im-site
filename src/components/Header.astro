@@ -1,0 +1,47 @@
+---
+import Icon from "./Icon.astro";
+import { profile } from "../data/site";
+
+const navItems = [
+  { label: "About", href: "/#about" },
+  { label: "Experience", href: "/#experience" },
+  { label: "Contact", href: "/#contact" },
+];
+---
+
+<header
+  class="sticky top-0 z-50 border-b border-line/80 bg-paper/85 backdrop-blur-md"
+>
+  <div class="shell flex h-16 items-center justify-between gap-3 sm:h-[4.5rem]">
+    <a
+      href="/#top"
+      class="inline-flex items-baseline whitespace-nowrap font-display text-[1.15rem] font-medium leading-none tracking-[-0.02em] text-ink min-[400px]:text-[1.3rem] sm:text-[1.55rem]"
+      aria-label={`${profile.name} — home`}
+    >
+      <span class="min-[350px]:hidden">IM</span>
+      <span class="hidden min-[350px]:inline">{profile.name}</span>
+      <span class="text-accent" aria-hidden="true">.</span>
+    </a>
+
+    <nav
+      aria-label="Primary"
+      class="flex items-center gap-3 min-[400px]:gap-5 sm:gap-7"
+    >
+      {
+        navItems.map((item) => (
+          <a href={item.href} class="nav-link">
+            {item.label}
+          </a>
+        ))
+      }
+      <a
+        href={profile.resumeUrl}
+        download
+        class="hidden h-9 items-center gap-1.5 rounded-full border border-ink/15 px-4 text-sm font-medium text-ink transition-colors hover:border-ink/35 hover:bg-surface sm:inline-flex"
+      >
+        Résumé
+        <Icon name="download" class="h-3.5 w-3.5 text-accent" />
+      </a>
+    </nav>
+  </div>
+</header>

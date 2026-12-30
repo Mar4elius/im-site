@@ -1,0 +1,28 @@
+---
+import Icon from "../components/Icon.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { profile } from "../data/site";
+---
+
+<BaseLayout
+  title={`Page not found — ${profile.name}`}
+  description="The page you are looking for could not be found."
+  noindex
+>
+  <section class="shell flex min-h-[62vh] flex-col justify-center py-20 sm:py-28">
+    <p class="eyebrow text-accent-strong">404</p>
+    <h1
+      class="mt-4 max-w-2xl font-display text-5xl font-medium leading-[0.98] tracking-[-0.03em] text-ink sm:text-6xl lg:text-7xl"
+    >
+      This page took a wrong turn.
+    </h1>
+    <p class="mt-5 max-w-lg text-[1.02rem] leading-8 text-muted">
+      The page you're looking for doesn't exist or has moved. Head back to the
+      homepage to find what you need.
+    </p>
+    <a href="/" class="btn btn-primary mt-8 w-fit">
+      Back to home
+      <Icon name="arrow-right" class="h-4 w-4" />
+    </a>
+  </section>
+</BaseLayout>

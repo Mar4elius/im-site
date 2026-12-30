@@ -1,0 +1,44 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "24"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+
+[[headers]]
+  for = "/_astro/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# Keep old links working after replacing the multi-page Gatsby site
+[[redirects]]
+  from = "/my-code"
+  to = "/#experience"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/my-code/"
+  to = "/#experience"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/about-me"
+  to = "/#about"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/about-me/"
+  to = "/#about"
+  status = 301
+  force = true

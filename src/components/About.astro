@@ -1,0 +1,44 @@
+---
+import { about } from "../data/site";
+---
+
+<section id="about" aria-labelledby="about-title" class="border-t border-line">
+  <div class="shell py-20 sm:py-24 lg:py-28">
+    <div class="grid gap-9 lg:grid-cols-12 lg:gap-12">
+      <div class="lg:col-span-4">
+        <p class="eyebrow text-accent-strong">01 — About</p>
+        <h2
+          id="about-title"
+          class="mt-4 max-w-xs font-display text-4xl font-medium leading-[1.05] tracking-[-0.02em] text-ink sm:text-[2.75rem]"
+        >
+          {about.heading}
+        </h2>
+      </div>
+
+      <div class="lg:col-span-8">
+        <div
+          class="max-w-[42rem] space-y-5 text-[1.02rem] leading-8 text-muted sm:text-[1.075rem]"
+        >
+          {about.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+        </div>
+
+        <dl
+          class="mt-10 grid gap-x-8 gap-y-7 border-t border-line pt-8 sm:grid-cols-3"
+        >
+          {
+            about.skillGroups.map((group) => (
+              <div>
+                <dt class="text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-ink">
+                  {group.label}
+                </dt>
+                <dd class="mt-2.5 text-sm leading-6 text-muted">
+                  {group.items.join(", ")}
+                </dd>
+              </div>
+            ))
+          }
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
