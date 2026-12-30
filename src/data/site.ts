@@ -70,7 +70,7 @@ export const about = {
   skillGroups: [
     {
       label: "Languages",
-      items: ["TypeScript", "JavaScript", "SQL"],
+      items: ["TypeScript", "JavaScript", "SQL", "Ruby", "PHP"],
     },
     {
       label: "Frameworks & tools",
